@@ -57,3 +57,6 @@ body{font-family:var(--body);background:var(--bg);letter-spacing:-.012em}::selec
 /* Hero punctuation: keep the final dot attached to the last word. */
 .hero h1 .hero-period{display:inline !important;white-space:nowrap;vertical-align:baseline;margin-left:.015em}
 .hero h1{overflow-wrap:normal;word-break:normal}
+
+/* B43 arrow icon: SVG mask, tinted by currentColor; no text glyph fallback on iOS. */
+.icon-arrow{display:inline-block;width:1em;height:1em;vertical-align:-.14em;flex:none;background-color:currentColor;-webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M7 17 17 7M7 7h10v10' fill='none' stroke='black' stroke-width='1.7' stroke-linecap='square' stroke-linejoin='miter'/%3E%3C/svg%3E");-webkit-mask-repeat:no-repeat;-webkit-mask-position:center;-webkit-mask-size:contain;mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M7 17 17 7M7 7h10v10' fill='none' stroke='black' stroke-width='1.7' stroke-linecap='square' stroke-linejoin='miter'/%3E%3C/svg%3E");mask-repeat:no-repeat;mask-position:center;mask-size:contain}
